@@ -12,7 +12,9 @@ FreeClip Menu 是为华为 FreeClip 2 典藏版开发的 macOS 菜单栏工具�
 
 ## 下载通用版 DMG
 
-登录 GitHub 后，在「构建通用版 DMG」的成功运行记录底部下载 `FreeClipMenu-universal.dmg`。同一个镜像支持 Apple Silicon 和 Intel Mac，挂载后可把应用拖到「应用程序」。CI 产物使用临时签名，未经 Apple 公证。[查看构建记录](https://github.com/zibo-chen/FreeClipMenu/actions/workflows/dmg.yml)
+从 GitHub Releases 下载最新版 `FreeClipMenu-<版本>-universal.dmg`。同一个镜像支持 Apple Silicon 和 Intel Mac。打开镜像后，把 `FreeClip Menu` 拖到「应用程序」。[下载最新发行版](https://github.com/zibo-chen/FreeClipMenu/releases/latest)
+
+开发预览可在登录 GitHub 后从 Actions 下载。CI 产物使用临时签名，未经 Apple 公证。[查看构建记录](https://github.com/zibo-chen/FreeClipMenu/actions/workflows/dmg.yml)
 
 也可以在本地运行 `./scripts/build-dmg.sh`，镜像生成在 `dist/FreeClipMenu-universal.dmg`。
 
