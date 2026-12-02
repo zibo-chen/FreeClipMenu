@@ -1,0 +1,2 @@
+"NSBluetoothAlwaysUsageDescription" = "FreeClip Menu reads battery levels and settings from your paired FreeClip 2. It can also detect when the case opens if you enable the automatic panel.";
+"NSBluetoothPeripheralUsageDescription" = "FreeClip Menu connects to your paired FreeClip 2 to read and update earbud settings.";

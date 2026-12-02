@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+dist/
+.DS_Store
+DerivedData/
+xcuserdata/
+/design-qa.md

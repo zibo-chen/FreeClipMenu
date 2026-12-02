@@ -1,0 +1,2 @@
+"NSBluetoothAlwaysUsageDescription" = "读取已配对的 FreeClip 2 的电量与设置，并在开启自动弹窗后识别开盖广播。";
+"NSBluetoothPeripheralUsageDescription" = "连接已配对的 FreeClip 2，读取和更新耳机设置。";

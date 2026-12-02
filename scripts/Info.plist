@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+    <key>CFBundleExecutable</key><string>FreeClipMenu</string>
+    <key>CFBundleIdentifier</key><string>local.freeclip.menu</string>
+    <key>CFBundleName</key><string>FreeClip Menu</string>
+    <key>CFBundleDisplayName</key><string>FreeClip Menu</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>读取已配对的 FreeClip 2 的电量与设置，并在开启自动弹窗后识别开盖广播。</string>
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>连接已配对的 FreeClip 2，读取和更新耳机设置。</string>
+</dict>
+</plist>
