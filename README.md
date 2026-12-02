@@ -10,6 +10,12 @@ FreeClip Menu 是为华为 FreeClip 2 典藏版开发的 macOS 菜单栏工具�
 - FreeClip 2 典藏版（设备型号后缀 `000173`）支持读写已识别的设置。普通 FreeClip 2 可尝试读取，功能视固件回复而定。其他型号尚未验证。
 - 耳机控制依赖蓝牙设备名称包含 `FreeClip 2`，并提供 RFCOMM 通道 1。开盖自动弹窗还依赖系统蓝牙名称包含 `典藏版`。识别有问题时，检查系统蓝牙设置中显示的设备名称。
 
+## 下载通用版 DMG
+
+登录 GitHub 后，在「构建通用版 DMG」的成功运行记录底部下载 `FreeClipMenu-universal.dmg`。同一个镜像支持 Apple Silicon 和 Intel Mac，挂载后可把应用拖到「应用程序」。CI 产物使用临时签名，未经 Apple 公证。[查看构建记录](https://github.com/zibo-chen/FreeClipMenu/actions/workflows/dmg.yml)
+
+也可以在本地运行 `./scripts/build-dmg.sh`，镜像生成在 `dist/FreeClipMenu-universal.dmg`。
+
 ## 从源码运行
 
 在项目根目录运行以下命令。

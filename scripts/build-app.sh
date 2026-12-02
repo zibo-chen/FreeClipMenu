@@ -1,7 +1,13 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/.."
-output_dir="$PWD/dist"
+case "$#:${1-}" in
+    0:) ;;
+    1:--universal) set -- --arch arm64 --arch x86_64 ;;
+    *) printf '用法：%s [--universal]\n' "$0" >&2; exit 2 ;;
+esac
+
+output_dir="${FREECLIP_APP_OUTPUT_DIR:-$PWD/dist}"
 output="$output_dir/FreeClip Menu.app"
 mkdir -p "$output_dir"
 staging_dir="$(mktemp -d "$output_dir/.build-app.XXXXXX")"
@@ -19,8 +25,8 @@ trap 'exit 1' HUP INT TERM
 
 # SwiftPM can retain deleted resources in an incremental build's resource bundle.
 scratch_path="$staging_dir/swift-build"
-swift build -c release --scratch-path "$scratch_path"
-binary_path="$(swift build -c release --scratch-path "$scratch_path" --show-bin-path)"
+swift build -c release --scratch-path "$scratch_path" "$@"
+binary_path="$(swift build -c release --scratch-path "$scratch_path" "$@" --show-bin-path)"
 
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 install -m 755 "$binary_path/FreeClipMenu" "$app/Contents/MacOS/FreeClipMenu"

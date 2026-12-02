@@ -79,8 +79,10 @@ struct AppStrings {
             language.rawValue
         }
         locale = Locale(identifier: identifier)
-        // SwiftPM normalizes localization directory names to lowercase.
-        bundle = AppResources.bundle.url(forResource: identifier.lowercased(), withExtension: "lproj")
+        let resources = AppResources.bundle
+        // SwiftPM's native and Xcode build systems can use different casing for the same localization.
+        let localization = resources.localizations.first { $0.caseInsensitiveCompare(identifier) == .orderedSame }
+        bundle = localization.flatMap { resources.url(forResource: $0, withExtension: "lproj") }
             .flatMap(Bundle.init(url:))
     }
 
